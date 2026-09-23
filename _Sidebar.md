@@ -6,7 +6,5 @@
 - [[Recipes]]
 - [[Troubleshooting]]
 - [[Internals]]
-- [[Changelog]]
-
 ---
 go 1.27 · stdlib only
