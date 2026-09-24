@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Quick Start]]
 - [[Cube Mode]]
+- [[GUI]]
 - [[Recipes]]
 - [[Troubleshooting]]
 - [[Internals]]
